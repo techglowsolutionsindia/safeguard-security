@@ -301,7 +301,27 @@
 
 @media (max-width: 479px) {
   .hero__content {
-    padding-block: 2.5rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 2.5rem 0.25rem;
+  }
+
+  .hero__title {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(2rem, 8vw, 2.75rem);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  .hero__description {
+    width: 100%;
+    max-width: 100%;
+    font-size: 0.95rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
   }
 
   .hero__eyebrow {
@@ -427,11 +447,12 @@
 }
 
 @media (max-width: 767px) {
-  .about-section {
+.about-section {
+    height: auto;
     min-height: auto;
     padding-block: 4rem;
     overflow: visible;
-  }
+}
 
   .about-section__layout {
     grid-template-columns: minmax(0, 1fr);
