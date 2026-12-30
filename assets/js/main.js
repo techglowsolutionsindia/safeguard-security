@@ -136,7 +136,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const headerHeight = header ? header.offsetHeight : 0;
     const activationLine = headerHeight + 100;
 
-    let activeItem = sections[0];
+    // No navigation item is active before the first linked section.
+    let activeItem = null;
 
     sections.forEach((item) => {
       if (item.section.getBoundingClientRect().top <= activationLine) {
@@ -145,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     sections.forEach(({ link }) => {
-      const isActive = link === activeItem.link;
+      const isActive = activeItem !== null && link === activeItem.link;
 
       link.classList.toggle("is-active", isActive);
 
