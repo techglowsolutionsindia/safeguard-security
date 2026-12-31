@@ -1858,3 +1858,49 @@
 /* ==================================================
    SAFEGUARD SECURITY - RESPONSIVE STYLES ENDED
 ================================================== */
+
+/* Desktop Layout Fix: 1200px–1599px */
+@media (min-width: 1200px) and (max-width: 1599px) {
+
+  /* Header Navigation */
+  .site-header__inner {
+    gap: 1rem;
+  }
+
+  .site-header__logo {
+    height: 46px;
+    max-width: 190px;
+  }
+
+  .site-nav__list {
+    gap: clamp(0.4rem, 0.7vw, 0.75rem);
+  }
+
+  .site-nav__link {
+    font-size: 0.78rem;
+  }
+
+  .site-header__cta {
+    padding-inline: 0.9rem;
+    font-size: 0.75rem;
+  }
+
+  /* Hero Heading */
+  .hero__content {
+    width: 100%;
+    max-width: 760px;
+  }
+
+  .hero__title {
+    width: 100%;
+    max-width: 700px;
+    font-size: clamp(2.5rem, 3.5vw, 3.5rem);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  .hero__description {
+    max-width: 560px;
+  }
+}
