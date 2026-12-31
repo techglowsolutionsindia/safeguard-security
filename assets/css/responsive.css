@@ -1904,3 +1904,123 @@
     max-width: 560px;
   }
 }
+
+/* ==================================================
+   TABLET / INTERMEDIATE VIEWPORT REFINEMENTS
+   Scoped to 768px–1199px to preserve approved desktop
+   and smartphone layouts.
+================================================== */
+@media (min-width: 768px) and (max-width: 1199px) {
+  /* Keep the compact header controls inside the viewport. */
+  .site-header__inner {
+    width: 100%;
+    min-width: 0;
+    gap: clamp(0.5rem, 1.5vw, 1rem);
+  }
+
+  .site-header__brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .site-header__logo {
+    width: auto;
+    height: auto;
+    max-width: clamp(145px, 20vw, 190px);
+    max-height: 44px;
+  }
+
+  .site-header__actions {
+    flex: 0 0 auto;
+    margin-left: auto;
+    gap: 0.5rem;
+  }
+
+  .site-header__cta {
+    min-width: 0;
+    min-height: 42px;
+    padding: 0.65rem clamp(0.65rem, 1.4vw, 1rem);
+    font-size: clamp(0.7rem, 0.9vw, 0.8125rem);
+    white-space: nowrap;
+  }
+
+  .site-nav__toggle {
+    flex: 0 0 44px;
+  }
+
+  /* Constrain hero content and allow all text to wrap naturally. */
+  .hero {
+    height: auto;
+    min-height: calc(100svh - var(--header-height));
+  }
+
+  .hero .container {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero__content {
+    width: 100%;
+    max-width: min(100%, 680px);
+    min-width: 0;
+    padding-block: clamp(3rem, 7vh, 5rem);
+  }
+
+  .hero__eyebrow {
+    max-width: 100%;
+    font-size: clamp(0.7rem, 1.2vw, 0.875rem);
+    letter-spacing: 0.11em;
+    overflow-wrap: anywhere;
+  }
+
+  .hero__title {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(2.1rem, 4.1vw, 3.1rem);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  .hero__title-accent {
+    display: inline;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .hero__description {
+    width: 100%;
+    max-width: min(100%, 620px);
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .hero__actions {
+    width: 100%;
+    max-width: 100%;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .hero__actions .btn {
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .hero__highlights {
+    width: 100%;
+    max-width: 100%;
+    flex-wrap: wrap;
+    column-gap: clamp(1rem, 2vw, 1.75rem);
+    row-gap: 0.85rem;
+  }
+
+  .hero__highlight {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
